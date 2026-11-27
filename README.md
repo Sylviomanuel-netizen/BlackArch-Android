@@ -1,2 +1,21 @@
-# BlackArch-Android
-BLACKARCH OPS — Native Arch Linux ARM and BlackArch on rooted Android
+# BlackArch Android
+
+**BLACKARCH OPS — Research & Investigation**
+
+A native Arch Linux ARM environment on a rooted Motorola Moto G 2025. Termux provides the entry point, Magisk supplies root, and Android supplies the running kernel. The recovered installation keeps its ext4 root filesystem on a LUKS2-encrypted SD card and displays XFCE through Termux:X11.
+
+**Release status:** historical recovery preview. The original Moto installation was demonstrated. A fresh installation on a second device and a full backup restore remain unverified.
+
+| Layer | Evidence from the original project |
+|---|---|
+| Host | Android ARM64, Magisk 31.1, kernel 5.15.180, SELinux enforcing during audit |
+| Userspace | Arch Linux ARM AArch64, native chroot, BlackArch pacman repository |
+| Storage | Original direct-ext4 launcher recovered from backup. Later launcher checks LUKS2 and mounts the decrypted ext4 filesystem. |
+| Login | The Termux entry point requests a biometric result. Opening an inactive encrypted volume separately requires a passphrase. |
+| Desktop | XFCE runs under a Linux user through Termux:X11. The original project demonstrated returning to Termux on logout. |
+
+The Motorola launchers contain device-specific assumptions. Review the recovery documentation before adapting them. Preserve existing installations, Android SELinux enforcement, and package signature verification.
+
+### Español
+
+Entorno nativo de Arch Linux ARM con paquetes de BlackArch para el Moto G 2025 con root. El sistema original funciona mediante chroot, usa una tarjeta SD cifrada con LUKS2 y muestra XFCE mediante Termux:X11. Esta edición documenta la instalación original. La instalación desde cero en un segundo teléfono y la restauración completa siguen pendientes.
