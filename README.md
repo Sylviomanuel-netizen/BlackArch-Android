@@ -1,4 +1,4 @@
-![BlackArch Android banner with an ARM64 terminal and red microSD circuit illustration](blackarch-android-banner.png)
+![BlackArch Android Cyber Terminal banner](BlackArch%20Android%20Cyber%20Terminal.png)
 
 # BlackArch Android
 
