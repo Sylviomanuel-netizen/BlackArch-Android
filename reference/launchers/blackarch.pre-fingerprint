@@ -1,0 +1,6 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+echo "[AUTHORIZED] Unlocking BlackArch SD card..."
+
+exec su -c '/system/bin/sh /data/data/com.termux/files/home/blackarch-luks-root.sh'

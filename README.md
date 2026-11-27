@@ -19,3 +19,12 @@ The Motorola launchers contain device-specific assumptions. Review the recovery 
 ### Español
 
 Entorno nativo de Arch Linux ARM con paquetes de BlackArch para el Moto G 2025 con root. El sistema original funciona mediante chroot, usa una tarjeta SD cifrada con LUKS2 y muestra XFCE mediante Termux:X11. Esta edición documenta la instalación original. La instalación desde cero en un segundo teléfono y la restauración completa siguen pendientes.
+
+### Project files
+
+| | English | Español |
+|---|---|---|
+| Signed base bootstrap (experimental) | [Installation](docs/en/bootstrap.md) | [Instalación](docs/es/instalacion.md) |
+| Moto compatibility, troubleshooting and backup recovery | [Recovery guide](docs/en/recovery.md) | [Guía de recuperación](docs/es/recuperacion.md) |
+
+[Recovered launchers](reference/launchers) · [Original checksums](reference/SHA256SUMS.original) · [Security](SECURITY.md) · [Upstream credits](THIRD_PARTY_NOTICES.md)

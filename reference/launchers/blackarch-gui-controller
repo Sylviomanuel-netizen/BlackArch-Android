@@ -1,0 +1,43 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+
+ROOT=/data/local/arch
+DISPLAY_NUM=:0
+X11_HOST="$TMPDIR/.X11-unix"
+X11_GUEST="$ROOT/tmp/.X11-unix"
+CONTROL="$ROOT/run/blackarch-gui-control"
+LOOP="/data/data/com.termux/files/home/blackarch-gui-control-loop.sh"
+
+echo "[+] Preparing Termux:X11..."
+
+pkill -f 'termux-x11.*:0' 2>/dev/null || true
+
+rm -rf "$X11_HOST"
+mkdir -p "$X11_HOST"
+chmod 1777 "$X11_HOST"
+
+termux-x11 "$DISPLAY_NUM" -ac >/dev/null 2>&1 &
+
+for i in $(seq 1 50); do
+    [ -S "$X11_HOST/X0" ] && break
+    sleep 0.1
+done
+
+[ -S "$X11_HOST/X0" ] || {
+    echo "[ERROR] Termux:X11 socket did not appear."
+    exit 1
+}
+
+su -c "
+umount '$X11_GUEST' 2>/dev/null || true
+mkdir -p '$X11_GUEST' '$CONTROL' '$ROOT/run/user/1001'
+mount --bind '$X11_HOST' '$X11_GUEST'
+chown 1001:1001 '$CONTROL' '$ROOT/run/user/1001'
+chmod 700 '$CONTROL' '$ROOT/run/user/1001'
+touch '$CONTROL/request'
+chown 1001:1001 '$CONTROL/request'
+chmod 600 '$CONTROL/request'
+nohup '$LOOP' >/dev/null 2>&1 &
+"
+
+echo "[+] BlackArch GUI controller ready."
