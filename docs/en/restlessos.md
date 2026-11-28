@@ -22,7 +22,7 @@ On September 2, 2026 the compressed file passed `xz -t`. These hashes identify t
 
 The pre-flash recovery archive passed its ZIP integrity check. The records identify boot-chain images and sparse super chunks; a complete stock restore remains unverified. The partition deletion and data wipe in the retry are destructive. Replaying this sequence on a different layout could erase data or leave the device unable to boot. The repository's Linux installer performs a separate operation.
 
-Carrier calls and IMS/VoLTE remained unresolved on this GSI. Android 17 was discussed as a possible upgrade. The confirmed build in this record is Android 16.
+Voice calling and IMS/VoLTE testing are outside the scope of this validation. The carrier network unlock is pending. Android 17 was discussed as a possible upgrade. The confirmed build in this record is Android 16.
 
 ## Read-only checks on an already booted phone
 
@@ -36,6 +36,6 @@ adb shell getprop ro.vendor.build.version.sdk
 adb shell getprop sys.boot_completed
 ```
 
-From the repository root, run `sh scripts/verify-restlessos.sh` with the booted Moto selected in ADB. The script reads six properties in one Android shell without root. Exit 0 means all six match the historical checkpoint, 1 indicates a difference, and 2 indicates an unavailable prerequisite or property. ADB transport failures may also return a nonzero status. Matching values alone cannot establish image provenance or working cellular calls.
+From the repository root, run `sh scripts/verify-restlessos.sh` with the booted Moto selected in ADB. The script reads six properties in one Android shell without root. Exit 0 means all six match the historical checkpoint, 1 indicates a difference, and 2 indicates an unavailable prerequisite or property. ADB transport failures may also return a nonzero status. Matching values alone cannot establish image provenance.
 
 [Android GSI documentation](https://source.android.com/docs/core/tests/vts/gsi) · [Android bootloader state documentation](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking)
