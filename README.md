@@ -1,8 +1,15 @@
 ![BlackArch Android Cyber Terminal banner](BlackArch%20Android%20Cyber%20Terminal.png)
 
-# BlackArch Android
+<h1 align="center">BlackArch Android</h1>
 
-**BLACKARCH OPS — Research & Investigation**
+<p align="center"><strong>BLACKARCH OPS — Research &amp; Investigation</strong></p>
+
+<p align="center">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-171717?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="XFCE" src="https://img.shields.io/badge/XFCE-101015?style=for-the-badge&amp;logo=xfce&amp;logoColor=E82127">
+</p>
 
 A native Arch Linux ARM environment on a rooted Motorola Moto G 2025. Termux provides the entry point, Magisk supplies root, and Android supplies the running kernel. The recovered installation keeps its ext4 root filesystem on a LUKS2-encrypted SD card and displays XFCE through Termux:X11.
 
