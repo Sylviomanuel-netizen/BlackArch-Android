@@ -22,7 +22,7 @@ El 2 de septiembre de 2026 el archivo comprimido pasó la prueba `xz -t`. Las hu
 
 El archivo ZIP de recuperación pasó la prueba de integridad. Los registros identifican imágenes de arranque y fragmentos de super. La restauración completa del firmware original sigue pendiente. Eliminar particiones y borrar datos son operaciones destructivas y dependen del diseño exacto del dispositivo. El instalador del entorno Linux es independiente.
 
-Las llamadas de voz y las pruebas de IMS/VoLTE quedan fuera de esta validación. El desbloqueo de red por parte del operador sigue pendiente. Android 17 se propuso como posible actualización; el arranque confirmado corresponde a Android 16.
+El propietario confirmó que las llamadas de voz funcionaban con el operador anterior en esta instalación de RestlessOS. Tras cambiar de operador, dejó en espera las pruebas de llamadas en la nueva red hasta que se complete el desbloqueo. El uso de IMS/VoLTE para esas llamadas no se verificó de forma independiente. Android 17 se propuso como posible actualización; el arranque confirmado corresponde a Android 16.
 
 ## Comprobaciones de solo lectura
 
