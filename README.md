@@ -5,10 +5,12 @@
 <p align="center"><strong>BLACKARCH OPS — Research &amp; Investigation</strong></p>
 
 <p align="center">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
-  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-171717?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
   <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
   <img alt="XFCE" src="https://img.shields.io/badge/XFCE-101015?style=for-the-badge&amp;logo=xfce&amp;logoColor=E82127">
+  <img alt="Termux" src="https://img.shields.io/badge/Termux-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="LUKS2" src="https://img.shields.io/badge/LUKS2-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
 
 A native Arch Linux ARM environment on a rooted Motorola Moto G 2025. Termux provides the entry point, Magisk supplies root, and Android supplies the running kernel. The recovered installation keeps its ext4 root filesystem on a LUKS2-encrypted SD card and displays XFCE through Termux:X11.
@@ -42,3 +44,8 @@ Entorno nativo de Arch Linux ARM con paquetes de BlackArch para el Moto G 2025 c
 | Moto compatibility, troubleshooting and backup recovery | [Recovery guide](docs/en/recovery.md) | [Guía de recuperación](docs/es/recuperacion.md) |
 
 [Recovered launchers](reference/launchers) · [Original checksums](reference/SHA256SUMS.original) · [Security](SECURITY.md) · [Upstream credits](THIRD_PARTY_NOTICES.md)
+
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.)
