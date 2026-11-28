@@ -22,7 +22,7 @@ On September 2, 2026 the compressed file passed `xz -t`. These hashes identify t
 
 The pre-flash recovery archive passed its ZIP integrity check. The records identify boot-chain images and sparse super chunks; a complete stock restore remains unverified. The partition deletion and data wipe in the retry are destructive. Replaying this sequence on a different layout could erase data or leave the device unable to boot. The repository's Linux installer performs a separate operation.
 
-Voice calling and IMS/VoLTE testing are outside the scope of this validation. The carrier network unlock is pending. Android 17 was discussed as a possible upgrade. The confirmed build in this record is Android 16.
+The owner confirmed that voice calls worked on this RestlessOS installation with the previous carrier. After switching carriers, the owner deferred voice-call testing on the new network pending the carrier unlock. The call transport (IMS/VoLTE) was not independently verified. Android 17 was discussed as a possible upgrade. The confirmed build in this record is Android 16.
 
 ## Read-only checks on an already booted phone
 
