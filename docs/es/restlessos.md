@@ -22,7 +22,7 @@ El 2 de septiembre de 2026 el archivo comprimido pasó la prueba `xz -t`. Las hu
 
 El archivo ZIP de recuperación pasó la prueba de integridad. Los registros identifican imágenes de arranque y fragmentos de super. La restauración completa del firmware original sigue pendiente. Eliminar particiones y borrar datos son operaciones destructivas y dependen del diseño exacto del dispositivo. El instalador del entorno Linux es independiente.
 
-Las llamadas y la integración IMS/VoLTE quedaron pendientes. Android 17 se propuso como posible actualización; el arranque confirmado corresponde a Android 16.
+Las llamadas de voz y las pruebas de IMS/VoLTE quedan fuera de esta validación. El desbloqueo de red por parte del operador sigue pendiente. Android 17 se propuso como posible actualización; el arranque confirmado corresponde a Android 16.
 
 ## Comprobaciones de solo lectura
 
@@ -36,6 +36,6 @@ adb shell getprop ro.vendor.build.version.sdk
 adb shell getprop sys.boot_completed
 ```
 
-Desde la raíz del repositorio, ejecuta `sh scripts/verify-restlessos.sh` con el Moto encendido y seleccionado en ADB. El script lee seis propiedades en una sesión de Android sin root. El código 0 indica seis coincidencias con el registro histórico, 1 indica una diferencia y 2 indica que falta una herramienta, conexión autorizada o propiedad. Un fallo de transporte ADB también puede devolver un código distinto de cero. Las coincidencias por sí solas no acreditan el origen de la imagen ni el funcionamiento de las llamadas.
+Desde la raíz del repositorio, ejecuta `sh scripts/verify-restlessos.sh` con el Moto encendido y seleccionado en ADB. El script lee seis propiedades en una sesión de Android sin root. El código 0 indica seis coincidencias con el registro histórico, 1 indica una diferencia y 2 indica que falta una herramienta, conexión autorizada o propiedad. Un fallo de transporte ADB también puede devolver un código distinto de cero. Las coincidencias por sí solas no acreditan el origen de la imagen.
 
 [Android GSI documentation](https://source.android.com/docs/core/tests/vts/gsi) · [Android bootloader state documentation](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking)
