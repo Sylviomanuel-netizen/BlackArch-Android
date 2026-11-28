@@ -30,7 +30,7 @@ Entorno nativo de Arch Linux ARM con paquetes de BlackArch para el Moto G 2025 c
 
 | | English | Español |
 |---|---|---|
-| RestlessOS 16 on the Moto G 2025 | [Android host installation record](docs/en/restlessos.md) | [Instalación del sistema Android](docs/es/restlessos.md) |
+| RestlessOS 16 on the Moto G 2025 | [Android host installation record](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025/blob/main/docs/en/restlessos.md) | [Instalación del sistema Android](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025/blob/main/docs/es/restlessos.md) |
 | Signed base bootstrap (experimental) | [Installation](docs/en/bootstrap.md) | [Instalación](docs/es/instalacion.md) |
 | Moto compatibility, troubleshooting and backup recovery | [Recovery guide](docs/en/recovery.md) | [Guía de recuperación](docs/es/recuperacion.md) |
 
